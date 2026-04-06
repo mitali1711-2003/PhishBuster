@@ -1,0 +1,119 @@
+{
+  "nav": {
+    "home": "Home",
+    "urlChecker": "URL Checker",
+    "emailChecker": "Email Checker",
+    "dashboard": "Dashboard",
+    "quiz": "Quiz",
+    "extension": "Extension",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "home": {
+    "title": "AI-Powered Phishing Detection",
+    "subtitle": "Protect yourself from phishing attacks. Our machine learning models analyze URLs and emails in real-time to keep you safe online.",
+    "totalScans": "Total Scans",
+    "phishingDetected": "Phishing Detected",
+    "urlScanner": "URL Scanner",
+    "urlDesc": "Paste any suspicious URL and our Random Forest model will analyze it for phishing indicators.",
+    "emailScanner": "Email Scanner",
+    "emailDesc": "Paste email or message text and our NLP model will detect phishing language patterns.",
+    "riskAnalysis": "Risk Analysis",
+    "riskDesc": "Get detailed risk scores and confidence levels for every scan you perform.",
+    "quizTitle": "Phishing Quiz",
+    "quizDesc": "Test your phishing awareness with our interactive quiz and learn to spot threats."
+  },
+  "urlChecker": {
+    "title": "URL Phishing Scanner",
+    "subtitle": "Paste a URL below to check if it's safe or a phishing attempt",
+    "label": "Enter URL",
+    "placeholder": "e.g. https://example.com/login?verify=true",
+    "scanBtn": "Scan URL",
+    "analyzing": "Analyzing URL features..."
+  },
+  "emailChecker": {
+    "title": "Email Phishing Scanner",
+    "subtitle": "Paste an email or message below to check for phishing language",
+    "label": "Enter Email / Message Text",
+    "placeholder": "e.g. URGENT: Your account has been compromised! Click here to verify your identity...",
+    "scanBtn": "Scan Message",
+    "analyzing": "Analyzing text with NLP..."
+  },
+  "result": {
+    "safe": "Safe - No Threat Detected",
+    "phishing": "Warning - Phishing Detected!",
+    "confidence": "Confidence",
+    "riskScore": "Risk Score",
+    "safeLabel": "Safe",
+    "dangerLabel": "Dangerous"
+  },
+  "xai": {
+    "aiExplanation": "AI Explanation",
+    "featureAnalysis": "Feature Analysis",
+    "suspiciousKeywords": "Suspicious Keywords Found",
+    "safeKeywords": "Safe Keywords",
+    "howItWorks": "How does this work?",
+    "howItWorksUrl": "Our model analyzes 9 structural features of the URL (like length, HTTPS usage, domain patterns) to determine if it matches known phishing patterns.",
+    "howItWorksEmail": "Our model learned which words appear frequently in phishing vs. safe messages. Words with a positive score are phishing signals. Words with a negative score are safety signals."
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Login to track your scan history",
+    "signupTitle": "Create Account",
+    "signupSubtitle": "Sign up to save your scan history",
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "loginBtn": "Login",
+    "signupBtn": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "title": "Your Dashboard",
+    "scanHistory": "Scan History",
+    "yourScans": "Your Scans",
+    "yourPhishing": "Phishing Found",
+    "yourSafe": "Safe Results",
+    "noHistory": "No scans yet. Try scanning a URL or email!",
+    "delete": "Delete",
+    "type": "Type",
+    "input": "Input",
+    "resultLabel": "Result",
+    "confidenceLabel": "Confidence",
+    "date": "Date"
+  },
+  "quiz": {
+    "title": "Phishing Awareness Quiz",
+    "subtitle": "Test your knowledge about phishing and online safety",
+    "startBtn": "Start Quiz",
+    "nextBtn": "Next Question",
+    "submitBtn": "Submit Answers",
+    "question": "Question",
+    "of": "of",
+    "score": "Your Score",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "explanation": "Explanation",
+    "tryAgain": "Try Again",
+    "excellent": "Excellent! You're a phishing expert!",
+    "good": "Good job! You know your stuff.",
+    "average": "Not bad, but keep learning!",
+    "needsWork": "You should brush up on phishing awareness."
+  },
+  "extension": {
+    "title": "Chrome Extension Concept",
+    "subtitle": "How PhishBuster could work as a browser extension",
+    "feature1Title": "Real-time Link Scanning",
+    "feature1Desc": "Automatically scans every link on web pages you visit and highlights suspicious ones with a colored border.",
+    "feature2Title": "Popup Quick Check",
+    "feature2Desc": "Click the extension icon to quickly paste and check any URL without leaving your current page.",
+    "feature3Title": "Risk Badge",
+    "feature3Desc": "Shows a badge on the extension icon with the count of suspicious links found on the current page.",
+    "feature4Title": "Email Integration",
+    "feature4Desc": "Scans email content in Gmail/Outlook web and warns you about phishing messages before you click any links.",
+    "note": "This is a concept page. The Chrome extension is planned for a future release."
+  },
+  "footer": "PhishBuster — Built with React, Flask, Scikit-learn & Python"
+}

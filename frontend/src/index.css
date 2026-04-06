@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════
+   PhishBuster - Custom Theme + 3D Animations
+   ═══════════════════════════════════════════ */
+
+@theme {
+  --color-phish-bg: #0a0a1a;
+  --color-phish-card: rgba(20, 20, 50, 0.6);
+  --color-phish-border: rgba(123, 47, 255, 0.15);
+  --color-phish-cyan: #00d4ff;
+  --color-phish-purple: #7b2fff;
+  --color-phish-pink: #ff2d95;
+  --color-phish-green: #00d48e;
+  --color-phish-red: #ff4757;
+  --color-phish-text: #e0e0e0;
+  --color-phish-muted: #888;
+  --color-phish-input-bg: rgba(10, 10, 26, 0.8);
+  --color-phish-input-border: rgba(123, 47, 255, 0.2);
+}
+
+body {
+  background: var(--color-phish-bg);
+  color: var(--color-phish-text);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* --- Floating Orb Animations --- */
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  animation: float 20s ease-in-out infinite;
+}
+.bg-orb:nth-child(1) {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, #7b2fff 0%, transparent 70%);
+  top: -10%; left: -5%;
+  animation-duration: 18s;
+}
+.bg-orb:nth-child(2) {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, #00d4ff 0%, transparent 70%);
+  top: 50%; right: -10%;
+  animation-duration: 22s;
+  animation-delay: -5s;
+}
+.bg-orb:nth-child(3) {
+  width: 350px; height: 350px;
+  background: radial-gradient(circle, #ff2d95 0%, transparent 70%);
+  bottom: -5%; left: 30%;
+  animation-duration: 25s;
+  animation-delay: -10s;
+}
+.bg-orb:nth-child(4) {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, #00ffab 0%, transparent 70%);
+  top: 30%; left: 10%;
+  animation-duration: 20s;
+  animation-delay: -7s;
+  opacity: 0.25;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(60px, -40px) scale(1.1); }
+  50% { transform: translate(-30px, 50px) scale(0.95); }
+  75% { transform: translate(40px, 20px) scale(1.05); }
+}
+
+/* --- Grid Overlay --- */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* --- Gradient Text Animation --- */
+.gradient-text {
+  background: linear-gradient(135deg, #00d4ff, #7b2fff, #ff2d95);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 4s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* --- Animated Gradient Button --- */
+.btn-gradient {
+  background: linear-gradient(135deg, #00d4ff, #7b2fff, #ff2d95);
+  background-size: 200% 200%;
+  animation: gradientShift 3s ease infinite;
+}
+
+/* --- Shine Effect --- */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: linear-gradient(transparent, rgba(255,255,255,0.1), transparent);
+  transform: rotate(45deg);
+  transition: 0.5s;
+  opacity: 0;
+}
+.btn-shine:hover::after {
+  opacity: 1;
+  left: 100%;
+}
+
+/* --- 3D Fade In --- */
+@keyframes fadeIn3D {
+  from { opacity: 0; transform: translateY(20px) rotateX(10deg); }
+  to { opacity: 1; transform: translateY(0) rotateX(0); }
+}
+.animate-fadeIn3D {
+  animation: fadeIn3D 0.6s ease forwards;
+}
+
+/* --- Risk Bar Gradient --- */
+.risk-gradient {
+  background: linear-gradient(90deg, #00d48e, #ffc107, #ff4757);
+}
+
+/* --- XAI bar gradients --- */
+.xai-bar-safe { background: linear-gradient(90deg, #00d48e, #00d4ff); }
+.xai-bar-danger { background: linear-gradient(90deg, #ff6b81, #ff4757); }
+
+/* --- Scrollbar --- */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0a1a; }
+::-webkit-scrollbar-thumb { background: rgba(123, 47, 255, 0.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(123, 47, 255, 0.5); }
